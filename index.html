@@ -1,549 +1,239 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Zhuoyuan Chen (Levin) — frontier foundation-model training across pretraining, post-training, reinforcement learning, and multimodal AI."
+      content="Zhuoyuan Chen (Levin) works on frontier-model training across pretraining, mid-training, post-training, and reinforcement learning."
     />
-    <title>Zhuoyuan Chen (Levin)</title>
+    <meta name="theme-color" content="#0b1220" />
+    <title>Zhuoyuan Chen (Levin) — Frontier Model Training &amp; RL</title>
     <link rel="icon" href="favicon.svg" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <link rel="preload" as="image" href="/levin.jpg" /><link
-      rel="preload"
-      as="image"
-      href="/brands/googlegemini.svg"
-    /><link rel="preload" as="image" href="/brands/apple.svg" /><link
-      rel="preload"
-      as="image"
-      href="/brands/google.svg"
-    /><link rel="preload" as="image" href="/brands/uber.svg" /><link
-      rel="preload"
-      as="image"
-      href="/brands/meta.svg"
-    /><link rel="preload" as="image" href="/brands/baidu.svg" />
-    <main>
-      <header class="site-header">
-        <a class="wordmark" href="#top">ZC<span>.</span></a>
-        <nav aria-label="Primary navigation">
-          <a href="#work">Selected work</a><a href="#experience">Experience</a
-          ><a href="#publications">Publications</a
-          ><a href="/resume.pdf">Résumé</a>
-        </nav>
-      </header>
-      <section class="hero shell" id="top">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            Frontier foundation models · Pretraining · Post-training · RL
-          </p>
-          <h1>Zhuoyuan Chen <span>(Levin)</span></h1>
-          <p class="lede">
-            I build learning systems that move from research ideas to
-            frontier-scale training and real products.
-          </p>
-          <p class="intro">
-            Research scientist with 15+ years building frontier foundation
-            models and large-scale learning systems. I work across the full
-            model lifecycle—from data and scaling ladders through pretraining,
-            mid-training, SFT, reinforcement learning, evaluation, and
-            deployment. Contributor to <strong>Grok</strong>,
-            <strong>Gemini</strong>, and <strong>Apple Vision Pro</strong>, with
-            particular depth in multimodal learning, generative modeling, and
-            large-scale RL.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#work"
-              >Explore selected work <span>↘</span></a
-            ><a
-              class="button"
-              href="https://scholar.google.com/citations?user=CWCGa-IAAAAJ"
-              target="_blank"
-              rel="noreferrer"
-              >Google Scholar ↗</a
-            ><a class="button" href="/resume.pdf">Résumé ↓</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Zhuoyuan Chen, home">ZC<span>.</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#focus">Focus</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="resume.pdf">Résumé</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Frontier model training · Reinforcement learning</p>
+            <h1>I train frontier models.</h1>
+            <p class="hero-deck">
+              Across pretraining, mid-training, post-training, and RL—from
+              scaling experiments to full-scale runs.
+            </p>
+            <p class="hero-intro">
+              I am <strong>Zhuoyuan Chen (Levin)</strong>, a research scientist
+              with hands-on experience across the complete model-training
+              lifecycle. At xAI, I helped build the pretraining scaling ladder
+              and worked in the small core group operating and diagnosing large
+              mid-training runs for <strong>Grok</strong>. At Google, I developed
+              post-training and RL recipes for <strong>Gemini</strong>, continuing
+              an RL thread that began with distributed AlphaZero systems at Meta FAIR.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="resume.pdf">Read résumé <span>↗</span></a>
+              <a class="button" href="mailto:chenzhuoyuan07@gmail.com">Email <span>↗</span></a>
+              <a
+                class="text-link"
+                href="https://scholar.google.com/citations?user=CWCGa-IAAAAJ"
+                target="_blank"
+                rel="noreferrer"
+                >Google Scholar ↗</a
+              >
+            </div>
           </div>
+          <aside class="identity-card" aria-label="Profile summary">
+            <img src="levin.jpg" alt="Zhuoyuan Chen (Levin)" />
+            <div class="identity-copy">
+              <strong>Zhuoyuan Chen</strong>
+              <span>Research Scientist</span>
+              <span>Palo Alto, California</span>
+            </div>
+          </aside>
         </div>
-        <aside class="portrait-wrap">
-          <img src="/levin.jpg" alt="Zhuoyuan Chen (Levin)" />
-          <div class="portrait-caption">
-            <span>Palo Alto, California</span
-            ><span>Open to frontier AI research</span>
-          </div>
-        </aside>
       </section>
-      <section class="signal-strip" aria-label="Career highlights">
+
+      <section class="signal-bar" aria-label="Career highlights">
         <div class="shell signal-grid">
-          <div><strong>15+</strong><span>years in AI research</span></div>
-          <div>
-            <strong>10,000+</strong><span>Google Scholar citations</span>
-          </div>
-          <div><strong>PT → RL</strong><span>full model lifecycle</span></div>
-          <div>
-            <strong>ICML · NeurIPS · CVPR · ICCV · ECCV</strong
-            ><span>research track record</span>
-          </div>
+          <div><strong>Grok 4.5 &amp; Grok 4.6</strong><span>core training contributor</span></div>
+          <div><strong>PT → MT → RL</strong><span>full training lifecycle</span></div>
+          <div><strong>AlphaZero → Gemini → Grok</strong><span>continuous RL thread</span></div>
+          <div><strong>10,000+</strong><span>research citations</span></div>
         </div>
       </section>
-      <section class="selected shell" id="work">
-        <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2>Models and systems<br />built across scales.</h2>
+
+      <section class="focus shell" id="focus">
+        <div class="section-lead">
+          <p class="kicker">What I do</p>
+          <h2>Training judgment<br />across every stage.</h2>
           <p>
-            My work connects frontier-model training, reinforcement learning,
-            generative modeling, and spatial intelligence.
+            My work centers on the decisions that make large runs succeed:
+            turning controlled experiments into reliable recipes, finding the
+            source of regressions, and balancing new capabilities with general
+            model quality.
           </p>
         </div>
-        <div class="project-list">
-          <article class="project">
-            <div class="project-art grok">
-              <span class="art-number">01</span>
-              <div class="grok-logo" role="img" aria-label="Grok">
-                <i></i><b>Grok</b>
-              </div>
-              <span class="art-title">Grok</span>
-            </div>
-            <div class="project-copy">
-              <p class="eyebrow">xAI · Frontier Models</p>
-              <h3>Grok</h3>
-              <p>
-                Frontier-model development across scaling ladders, pretraining,
-                mid-training, post-training, evaluation, large-scale data, and
-                successive Grok releases.
-              </p>
-              <div class="tags">
-                <span>Pretraining</span><span>Post-training</span
-                ><span>Evaluation</span>
-              </div>
-            </div>
+
+        <div class="focus-grid">
+          <article>
+            <span class="focus-number">01</span>
+            <h3>Pretraining &amp; mid-training</h3>
+            <p>
+              Scaling ladders, data mixtures, curriculum design, run monitoring,
+              trace analysis, failure diagnosis, and large-run decision making.
+            </p>
           </article>
-          <article class="project">
-            <div class="project-art gemini">
-              <span class="art-number">02</span>
-              <div class="gemini-logo">
-                <img src="/brands/googlegemini.svg" alt="" /><b>Gemini</b>
-              </div>
-              <span class="art-title">Gemini</span>
-            </div>
-            <div class="project-copy">
-              <p class="eyebrow">Google · Foundation Models</p>
-              <h3>Gemini</h3>
-              <p>
-                Billion-scale data construction, end-to-end training and
-                controlled ablations, model adaptation, and release evaluation
-                integrated with Gemini core training pipelines.
-              </p>
-              <div class="tags">
-                <span>SFT / RL</span><span>Data</span
-                ><span>Model Adaptation</span>
-              </div>
-            </div>
+          <article>
+            <span class="focus-number">02</span>
+            <h3>Post-training &amp; RL</h3>
+            <p>
+              SFT and RL recipes, policy optimization, reward-driven learning,
+              distributed self-play, evaluation, and training-dynamics analysis.
+            </p>
           </article>
-          <article class="project">
-            <div class="project-art opengo">
-              <span class="art-number">03</span>
-              <div class="go-board" role="img" aria-label="Go board">
-                <i></i><i></i><i></i><i></i><i></i><i></i>
-              </div>
-              <span class="art-title">ELF OpenGo</span>
-            </div>
-            <div class="project-copy">
-              <p class="eyebrow">Meta FAIR · Reinforcement Learning</p>
-              <h3>ELF OpenGo</h3>
-              <p>
-                A large-scale open reproduction and analysis of AlphaZero,
-                spanning distributed self-play, training, inference, and
-                evaluation. ICML 2019 Oral.
-              </p>
-              <div class="tags">
-                <span>AlphaZero</span><span>Distributed RL</span
-                ><span>ICML Oral</span>
-              </div>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-art voxel">
-              <span class="art-number">04</span>
-              <div class="voxel-scene" role="img" aria-label="Voxel world">
-                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                ><i></i><i></i><i></i><i></i><i></i><i></i>
-              </div>
-              <span class="art-title">VoxelCNN</span>
-            </div>
-            <div class="project-copy">
-              <p class="eyebrow">Meta FAIR · Generative Modeling</p>
-              <h3>VoxelCNN</h3>
-              <p>
-                Order-aware autoregressive generation for structured 3D
-                worlds—an early bridge between generative modeling and spatial
-                intelligence.
-              </p>
-              <div class="tags">
-                <span>Autoregressive</span><span>3D</span><span>ICCV</span>
-              </div>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-art vision">
-              <span class="art-number">05</span>
-              <div class="vision-logo">
-                <img src="/brands/apple.svg" alt="" /><b>Vision Pro</b>
-              </div>
-              <span class="art-title">Vision Pro</span>
-            </div>
-            <div class="project-copy">
-              <p class="eyebrow">Apple · Spatial Intelligence</p>
-              <h3>Vision Pro</h3>
-              <p>
-                Led production 3D perception with voxelized RGB-D inputs,
-                temporal fusion, detection, and scene reconstruction deployed in
-                Apple Vision Pro.
-              </p>
-              <div class="tags">
-                <span>3D Perception</span><span>RGB-D</span><span>Product</span>
-              </div>
-            </div>
+          <article>
+            <span class="focus-number">03</span>
+            <h3>Capability development</h3>
+            <p>
+              Targeted supervision, controlled ablations, few-shot and
+              perplexity evaluation, regression prevention, and release-quality
+              feedback loops.
+            </p>
           </article>
         </div>
       </section>
-      <section class="experience" id="experience">
+
+      <section class="work" id="experience">
         <div class="shell">
-          <div class="section-heading compact">
-            <p class="eyebrow">Experience</p>
-            <h2>Research, training,<br />and production.</h2>
-          </div>
-          <div class="role-list">
-            <article class="role">
-              <div class="company-mark xai">
-                <span class="xai-wordmark">xAI</span>
-              </div>
-              <div>
-                <h3>xAI</h3>
-                <p>Member of Technical Staff</p>
-                <span>Omni / Multimodal Foundation Models</span>
-              </div>
-              <time>2025–2026</time>
-            </article>
-            <article class="role">
-              <div class="company-mark google">
-                <img src="/brands/google.svg" alt="Google logo" />
-              </div>
-              <div>
-                <h3>Google</h3>
-                <p>Staff Research Engineer &amp; Tech Lead</p>
-                <span>Vertex AI / Gemini</span>
-              </div>
-              <time>2024–2025</time>
-            </article>
-            <article class="role">
-              <div class="company-mark apple">
-                <img src="/brands/apple.svg" alt="Apple logo" />
-              </div>
-              <div>
-                <h3>Apple</h3>
-                <p>Staff Research Scientist &amp; Tech Lead</p>
-                <span>Applied Foundation Models</span>
-              </div>
-              <time>2020–2024</time>
-            </article>
-            <article class="role">
-              <div class="company-mark uber-atg">
-                <img src="/brands/uber.svg" alt="Uber logo" />
-              </div>
-              <div>
-                <h3>Uber ATG</h3>
-                <p>Senior Research Scientist</p>
-                <span>Autonomous Driving Research</span>
-              </div>
-              <time>2019–2020</time>
-            </article>
-            <article class="role">
-              <div class="company-mark meta-fair">
-                <img src="/brands/meta.svg" alt="Meta logo" />
-              </div>
-              <div>
-                <h3>Meta FAIR</h3>
-                <p>Research Engineer</p>
-                <span>Reinforcement Learning &amp; Generative Models</span>
-              </div>
-              <time>2017–2019</time>
-            </article>
-            <article class="role">
-              <div class="company-mark baidu-research">
-                <img src="/brands/baidu.svg" alt="Baidu logo" />
-              </div>
-              <div>
-                <h3>Baidu Research</h3>
-                <p>Senior Research Scientist</p>
-                <span>Institute of Deep Learning</span>
-              </div>
-              <time>2014–2017</time>
-            </article>
-          </div>
-          <div class="education">
-            <p class="eyebrow">Education</p>
+          <div class="section-title-row">
             <div>
-              <strong>Northwestern University</strong
-              ><span
-                >Ph.D., Electrical Engineering &amp; Computer Science ·
-                2014</span
-              >
+              <p class="kicker">Selected experience</p>
+              <h2>Frontier training,<br />not a single vertical.</h2>
             </div>
-            <div>
-              <strong>Tsinghua University</strong
-              ><span
-                >M.S., Computer Science · B.S., Mathematics &amp; Physics</span
-              >
+            <p>
+              I have moved across model generations and organizations while
+              staying close to the same core problem: how learning systems gain
+              capability reliably at scale.
+            </p>
+          </div>
+
+          <article class="role featured">
+            <div class="role-meta"><span>2025–2026</span><strong>xAI</strong></div>
+            <div class="role-body">
+              <p class="role-label">Member of Technical Staff · Foundation Model Training</p>
+              <h3>Grok: from scaling ladders to full-scale training</h3>
+              <p>
+                Core contributor to successive Grok generations, including
+                Grok 4.5 and Grok 4.6, across pretraining, mid-training, SFT/RL, and evaluation.
+                I helped build the pretraining scaling ladder and served in the
+                small core group operating and debugging large mid-training runs—
+                reading traces, diagnosing failures and regressions, and informing
+                curriculum, data-mixture, and recipe decisions.
+              </p>
+              <ul class="tags" aria-label="xAI focus areas">
+                <li>Scaling ladders</li><li>Large-run diagnostics</li><li>Mid-training</li><li>SFT / RL</li>
+              </ul>
             </div>
+          </article>
+
+          <article class="role">
+            <div class="role-meta"><span>2024–2025</span><strong>Google</strong></div>
+            <div class="role-body">
+              <p class="role-label">Staff Research Engineer &amp; Tech Lead · Vertex AI / Gemini</p>
+              <h3>Gemini: capability development through training</h3>
+              <p>
+                Developed post-training and RL recipes through billion-scale
+                training data, end-to-end model runs, and controlled ablations.
+                Validated improvements entered Gemini core pipelines. I also built
+                SFT, RL, LoRA adaptation, and release-evaluation workflows and
+                contributed across Gemini 1.5, 2.0, 2.5, and Gemini 3.
+              </p>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="role-meta"><span>2017–2019</span><strong>Meta FAIR</strong></div>
+            <div class="role-body">
+              <p class="role-label">Research Engineer · Large-Scale Reinforcement Learning</p>
+              <h3>ELF OpenGo: distributed AlphaZero systems</h3>
+              <p>
+                Built large-scale reinforcement-learning systems spanning
+                distributed self-play, training, inference, and evaluation for
+                ELF OpenGo, an open reproduction and analysis of AlphaZero.
+                Published as an ICML 2019 Oral.
+              </p>
+            </div>
+          </article>
+
+          <div class="earlier-career">
+            <p class="kicker">Earlier career</p>
+            <p>
+              Before frontier foundation models, I led production learning
+              systems at <strong>Apple</strong>, researched robust learning for
+              safety-critical systems at <strong>Uber ATG</strong>, and worked on
+              deep learning, RL, and training infrastructure at
+              <strong>Baidu Research</strong>. These roles built the systems and
+              research foundation I now bring to frontier-scale training.
+            </p>
           </div>
         </div>
       </section>
-      <section class="publications shell" id="publications">
-        <div class="section-heading publications-heading">
-          <div>
-            <p class="eyebrow">Publications &amp; technical releases</p>
-            <h2>A long arc of<br />learning systems.</h2>
-          </div>
-          <p>
-            Selected model releases, conference papers, technical reports, and
-            foundational work from 2009–2026. For citation details, see
-            <a
-              href="https://scholar.google.com/citations?user=CWCGa-IAAAAJ"
-              target="_blank"
-              rel="noreferrer"
-              >Google Scholar ↗</a
-            >.
-          </p>
+
+      <section class="research shell" id="research">
+        <div class="section-lead narrow">
+          <p class="kicker">Selected releases &amp; research</p>
+          <h2>A long arc of<br />learning systems.</h2>
         </div>
-        <ol class="publication-list">
-          <li>
-            <span class="pub-index">01</span><span class="pub-year">2026</span
-            ><strong>Introducing Grok 4.5</strong
-            ><span class="pub-venue">xAI Model Release</span>
-          </li>
-          <li>
-            <span class="pub-index">02</span><span class="pub-year">2026</span
-            ><strong>Grok 4.3</strong
-            ><span class="pub-venue">xAI Flagship Model Release</span>
-          </li>
-          <li>
-            <span class="pub-index">03</span><span class="pub-year">2026</span
-            ><strong>Grok 4.20 System Card</strong
-            ><span class="pub-venue">xAI Technical Report</span>
-          </li>
-          <li>
-            <span class="pub-index">04</span><span class="pub-year">2025</span
-            ><strong
-              >Gemini 3: Introducing the Latest Gemini AI Model from
-              Google</strong
-            ><span class="pub-venue">Google Model Release</span>
-          </li>
-          <li>
-            <span class="pub-index">05</span><span class="pub-year">2025</span
-            ><strong
-              >Gemini 2.5: Pushing the Frontier with Advanced Reasoning,
-              Multimodality, Long Context, and Next-Generation Agentic
-              Capabilities</strong
-            ><span class="pub-venue">Technical Report</span>
-          </li>
-          <li>
-            <span class="pub-index">06</span><span class="pub-year">2024</span
-            ><a
-              href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/"
-              target="_blank"
-              rel="noreferrer"
-              ><strong
-                >Gemini 2.0: Our New AI Model for the Agentic Era</strong
-              ></a
-            ><span class="pub-venue">Google Model Release</span>
-          </li>
-          <li>
-            <span class="pub-index">07</span><span class="pub-year">2024</span
-            ><strong
-              >Gemini 1.5: Unlocking Multimodal Understanding Across Millions of
-              Tokens of Context</strong
-            ><span class="pub-venue">Technical Report</span>
-          </li>
-          <li>
-            <span class="pub-index">08</span><span class="pub-year">2023</span
-            ><strong>A Bitter Lesson: Is MAE Really a Good Generator?</strong
-            ><span class="pub-venue">arXiv</span>
-          </li>
-          <li>
-            <span class="pub-index">09</span><span class="pub-year">2022</span
-            ><strong
-              >GAUDI: A Neural Architect for Immersive 3D Scene
-              Generation</strong
-            ><span class="pub-venue">NeurIPS</span>
-          </li>
-          <li>
-            <span class="pub-index">10</span><span class="pub-year">2021</span
-            ><strong
-              >ARKitScenes: A Diverse Real-World Dataset for 3D Indoor Scene
-              Understanding Using Mobile RGB-D Data</strong
-            ><span class="pub-venue">NeurIPS</span>
-          </li>
-          <li>
-            <span class="pub-index">11</span><span class="pub-year">2020</span
-            ><strong
-              >ShapeAdv: Generating Shape-Aware Adversarial 3D Point
-              Clouds</strong
-            ><span class="pub-venue">ECCV</span>
-          </li>
-          <li>
-            <span class="pub-index">12</span><span class="pub-year">2019</span
-            ><strong
-              >Order-Aware Generative Modeling Using the 3D-Craft
-              Dataset</strong
-            ><span class="pub-venue">ICCV</span>
-          </li>
-          <li>
-            <span class="pub-index">13</span><span class="pub-year">2019</span
-            ><strong
-              >CraftAssist: A Framework for Dialogue-Enabled Interactive
-              Agents</strong
-            ><span class="pub-venue">arXiv</span>
-          </li>
-          <li>
-            <span class="pub-index">14</span><span class="pub-year">2019</span
-            ><strong>Why Build an Assistant in Minecraft?</strong
-            ><span class="pub-venue">arXiv</span>
-          </li>
-          <li>
-            <span class="pub-index">15</span><span class="pub-year">2019</span
-            ><strong
-              >ELF OpenGo: An Analysis and Open Reimplementation of
-              AlphaZero</strong
-            ><span class="pub-venue">ICML Oral</span>
-          </li>
-          <li>
-            <span class="pub-index">16</span><span class="pub-year">2017</span
-            ><strong
-              >An Analysis of Feature Regularization for Low-Shot
-              Learning</strong
-            ><span class="pub-venue">Technical Report</span>
-          </li>
-          <li>
-            <span class="pub-index">17</span><span class="pub-year">2016</span
-            ><strong
-              >Mining Spatial and Spatio-Temporal ROIs for Video Action
-              Recognition</strong
-            ><span class="pub-venue">ECCV Workshop</span>
-          </li>
-          <li>
-            <span class="pub-index">18</span><span class="pub-year">2016</span
-            ><strong
-              >Integrated Variational and Nearest Neighbor Field for Optical
-              Flow</strong
-            ><span class="pub-venue">ECCV</span>
-          </li>
-          <li>
-            <span class="pub-index">19</span><span class="pub-year">2015</span
-            ><strong
-              >A Deep Visual Correspondence Embedding Model for Stereo Matching
-              Costs</strong
-            ><span class="pub-venue">ICCV</span>
-          </li>
-          <li>
-            <span class="pub-index">20</span><span class="pub-year">2013</span
-            ><strong
-              >Robust Dictionary Learning by Error Source Decomposition</strong
-            ><span class="pub-venue">ICCV</span>
-          </li>
-          <li>
-            <span class="pub-index">21</span><span class="pub-year">2013</span
-            ><strong
-              >Caranx: Scalable Social Image Index Using a Phylogenetic Tree of
-              Hashtags</strong
-            ><span class="pub-venue">SC</span>
-          </li>
-          <li>
-            <span class="pub-index">22</span><span class="pub-year">2013</span
-            ><strong
-              >Large Displacement Optical Flow from Nearest Neighbor
-              Fields</strong
-            ><span class="pub-venue">CVPR</span>
-          </li>
-          <li>
-            <span class="pub-index">23</span><span class="pub-year">2012</span
-            ><strong
-              >Robust 3D Action Recognition with Random Occupancy
-              Patterns</strong
-            ><span class="pub-venue">ECCV</span>
-          </li>
-          <li>
-            <span class="pub-index">24</span><span class="pub-year">2012</span
-            ><strong
-              >Decomposing and Regularizing Sparse/Non-Sparse Components for
-              Motion Field Estimation</strong
-            ><span class="pub-venue">CVPR</span>
-          </li>
-          <li>
-            <span class="pub-index">25</span><span class="pub-year">2012</span
-            ><strong
-              >Spatial Locality-Aware Sparse Coding and Dictionary
-              Learning</strong
-            ><span class="pub-venue">JMLR</span>
-          </li>
-          <li>
-            <span class="pub-index">26</span><span class="pub-year">2011</span
-            ><strong
-              >Action Recognition with Multiscale Spatio-Temporal
-              Contexts</strong
-            ><span class="pub-venue">CVPR</span>
-          </li>
-          <li>
-            <span class="pub-index">27</span><span class="pub-year">2011</span
-            ><strong
-              >A Compressive Sensing Reconstruction Algorithm for Trinary and
-              Binary Sparse Signals Using Pre-Mapping</strong
-            ><span class="pub-venue">DCC Oral</span>
-          </li>
-          <li>
-            <span class="pub-index">28</span><span class="pub-year">2010</span
-            ><strong
-              >Reconstruction of Sparse Binary Signals Using Compressive
-              Sensing</strong
-            ><span class="pub-venue">DCC</span>
-          </li>
-          <li>
-            <span class="pub-index">29</span><span class="pub-year">2010</span
-            ><strong>Blind Motion Deblurring Using Local Minimum</strong
-            ><span class="pub-venue">Inverse Problems</span>
-          </li>
-          <li>
-            <span class="pub-index">30</span><span class="pub-year">2009</span
-            ><strong>Auto-Cut for Web Images</strong
-            ><span class="pub-venue">ACM Multimedia</span>
-          </li>
-        </ol>
+        <div class="release-list">
+          <div>
+            <span>2026</span><strong>Grok 4.6</strong><em>xAI frontier model</em>
+          </div>
+          <a href="https://x.ai/news/grok-4-5" target="_blank" rel="noreferrer">
+            <span>2026</span><strong>Grok 4.5</strong><em>xAI model release ↗</em>
+          </a>
+          <a href="https://docs.x.ai/developers/models/grok-4.3" target="_blank" rel="noreferrer">
+            <span>2026</span><strong>Grok 4.3</strong><em>xAI model release ↗</em>
+          </a>
+          <a href="https://blog.google/products-and-platforms/products/gemini/gemini-3/" target="_blank" rel="noreferrer">
+            <span>2024–2025</span><strong>Gemini 1.5, 2.0, 2.5 &amp; Gemini 3</strong><em>Google model releases ↗</em>
+          </a>
+          <div><span>2019</span><strong>ELF OpenGo</strong><em>ICML Oral</em></div>
+        </div>
+        <p class="research-note">
+          My earlier research spans generative modeling, robust learning, and
+          production machine learning, with publications at ICML, NeurIPS, CVPR,
+          ICCV, and ECCV. See the complete record on
+          <a href="https://scholar.google.com/citations?user=CWCGa-IAAAAJ" target="_blank" rel="noreferrer">Google Scholar ↗</a>.
+        </p>
       </section>
-      <footer>
-        <div class="shell footer-grid">
-          <div>
-            <p class="eyebrow">Let’s connect</p>
-            <h2>Building what<br />comes next.</h2>
-          </div>
-          <div class="footer-links">
-            <a href="mailto:chenzhuoyuan07@gmail.com">Email ↗</a
-            ><a
-              href="https://github.com/Levintsky"
-              target="_blank"
-              rel="noreferrer"
-              >GitHub ↗</a
-            ><a
-              href="https://scholar.google.com/citations?user=CWCGa-IAAAAJ"
-              target="_blank"
-              rel="noreferrer"
-              >Google Scholar ↗</a
-            ><a href="/resume.pdf">Résumé ↓</a>
-          </div>
-          <p class="copyright">© 2026 Zhuoyuan Chen</p>
-        </div>
-      </footer>
     </main>
+
+    <footer>
+      <div class="shell footer-grid">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2>Let’s train what<br />comes next.</h2>
+        </div>
+        <div class="footer-links">
+          <a href="mailto:chenzhuoyuan07@gmail.com">Email ↗</a>
+          <a href="https://github.com/Levintsky" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://scholar.google.com/citations?user=CWCGa-IAAAAJ" target="_blank" rel="noreferrer">Scholar ↗</a>
+          <a href="resume.pdf">Résumé ↗</a>
+        </div>
+        <p class="copyright">© 2026 Zhuoyuan Chen</p>
+      </div>
+    </footer>
   </body>
 </html>
